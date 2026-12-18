@@ -1,0 +1,12 @@
+/build*/
+*.exe
+*.o
+*.obj
+/coursework
+/task_tests
+tasks.txt
+tasks.txt.tmp
+test_*.txt
+.vscode/
+.idea/
+.DS_Store
